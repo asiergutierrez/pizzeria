@@ -6,8 +6,7 @@
         ?>
         <li><a href="./login.php">Login</a></li>
         <?php
-        }
-        if (isset($_SESSION["rol"])) {
+        } else {
         ?>
         <li><a href="./logout.php">Logout</a></li>
         <?php
